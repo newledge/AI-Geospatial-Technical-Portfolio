@@ -1,74 +1,76 @@
-# AI & Geospatial Engineering | Technical Portfolio
+# Yongzhe Zhang — AI Research and Engineering
 
-**Applied AI • Earth observation • Multimodal systems • Scientific computing**
+[GitHub](https://github.com/newledge) · [Email](mailto:zhangyongzhea@126.com)
 
-This portfolio presents selected technical work across several years of applied algorithm development, domain AI and scientific computing. It is organized as an English-language, reviewable index of research and engineering experience, with emphasis on data provenance, reproducible evaluation and responsible deployment.
+I've worked in algorithm development since 2014. I started with advertising, ranking and recommendation systems, then moved into computer vision and medical imaging. Since 2024, much of my work has been in remote sensing, GIS and language models for natural-resource applications. I also work on molecular modeling and robotic motion prediction.
 
-## Featured Work in Urban AI and Geospatial Engineering
+This repository collects notes on selected projects and a few small Python examples.
 
-Start with [urban data reasoning](01_GenAI_Cities_Challenge/Architecture.md), [building extraction](02_Building_Extraction/Methodology.md), [satellite embeddings](03_Global_Geospatial_AI/README.md) and [land-use monitoring](04_Land_Use_Monitoring/README.md) for work most relevant to sustainable cities. The underlying design experience is transferable to proposed staff-facing municipal GIS workflows; no Skopje deployment or municipal partnership is claimed.
+## Remote sensing and GIS
 
-## Project index
+- [Building extraction and change detection](02_Building_Extraction/Methodology.md) — aerial image segmentation, individual building footprints, multi-date image comparison, DSM-assisted analysis and GIS output. I have worked with U-Net and Siamese architectures, tiled inference and difficult-sample evaluation.
+- [Tree canopy and settlement mapping](10_Tree_Canopy_And_Settlements/README.md) — high-resolution vegetation and settlement mapping. See also [individual tree-crown segmentation](10_Tree_Canopy_And_Settlements/Individual_Tree_Research.md), with particular attention to overlapping crowns and poorly defined boundaries.
+- [Satellite embeddings for road and building mapping](03_Global_Geospatial_AI/README.md) — a local research pilot using satellite image embeddings and limited labeled data.
+- [Land-use status monitoring](04_Land_Use_Monitoring/README.md) — parcel-level classification of idle, partly developed and developed land; global and local image features, label review and spatial analysis.
+- [Agricultural remote sensing](06_Agricultural_Remote_Sensing/README.md) — crop recognition, semantic segmentation and model evaluation across different image resolutions.
+- [Plant detection and counting](07_Tobacco_Plant_Recognition/README.md) — plant localization at different growth stages, spatial point generation and duplicate removal.
+- [Terrain and object-height processing](08_Terrain_And_Object_Heights/README.md) — surface-height data processing and above-ground object filtering.
+- [Scale robustness in aerial image segmentation](09_Scale_Robust_Segmentation/README.md) — experiments on training at different resolutions, batch normalization and inference stability.
 
-### Geospatial & Earth observation
+[2026 geospatial engineering overview](docs/2026-geospatial-engineering.md)
 
-| Project | Status |
+## Language models and urban data
+
+- [Natural-resource knowledge retrieval](11_Natural_Resources_RAG/README.md) — document processing, retrieval-augmented generation (RAG), domain fine-tuning and model distillation.
+- [Multimodal AI engineering](12_Multimodal_AI_Engineering/README.md) — visual model adaptation, structured outputs and inference service development.
+- [Urban data question answering](01_GenAI_Cities_Challenge/Architecture.md) — questions that require information from documents, tables, maps or other spatial datasets. I use a language model to interpret questions and select relevant evidence, while numerical and spatial calculations are performed by software.
+
+### GenAI for Good: Cities Edition
+
+I am participating in the challenge with Yongting Pan (GeoEvidence AI). We have proposed an assistant for maintaining Skopje's green infrastructure records, with document extraction, spatial matching and staff review of proposed updates. This is a project proposal, not a deployed municipal system. Competition-specific code and data are not included here.
+
+## Python examples
+
+These scripts use synthetic inputs, so they can be run without downloading datasets or model weights.
+
+| Example | Description |
 | --- | --- |
-| [High-resolution building extraction and change monitoring](02_Building_Extraction/Methodology.md) | Internal engineering development and evaluation |
-| [Satellite embeddings for road and building mapping](03_Global_Geospatial_AI/README.md) | Local research pilot |
-| [AI-assisted land-use status monitoring](04_Land_Use_Monitoring/README.md) | Internal evaluation |
-| [Agricultural remote sensing and crop recognition](06_Agricultural_Remote_Sensing/README.md) | Development and controlled experiments |
-| [Tobacco plant detection and growth-stage monitoring](07_Tobacco_Plant_Recognition/README.md) | Internal development and validation |
-| [Terrain processing and above-ground object filtering](08_Terrain_And_Object_Heights/README.md) | Engineering development |
-| [Scale robustness in aerial image segmentation](09_Scale_Robust_Segmentation/README.md) | Controlled research; manuscript development |
-| [Tree canopy and rural settlement mapping](10_Tree_Canopy_And_Settlements/README.md) | Research and engineering development |
+| [Mask evaluation](examples/README.md) | IoU, precision and recall with excluded pixels. |
+| [Register validation](examples/evidence_register.py) | Source ID checks, planned and confirmed records, counts and areas. |
+| [Temporal change audit](examples/temporal_change/README.md) | Gain, loss, net area and valid coverage from two aligned masks. |
 
-### Language models & AI engineering
-
-| Project | Status |
-| --- | --- |
-| [Evidence-aware urban data reasoning](01_GenAI_Cities_Challenge/Architecture.md) | Public competition result; exact solver provenance not independently verified |
-| [Domain-specific knowledge retrieval for natural resources](11_Natural_Resources_RAG/README.md) | Applied system development |
-| [Multimodal model training and inference engineering](12_Multimodal_AI_Engineering/README.md) | Experimental and engineering work |
-
-### Biomedical & scientific AI
-
-| Project | Status |
-| --- | --- |
-| [Evidence-aware scientific AI and molecular screening](05_Scientific_AI/README.md) | Computational research |
-| [Anatomically structured hand X-ray analysis](13_Bone_Maturity_AI/README.md) | Multi-stage computational research |
-| [Pediatric heart-sound analysis](14_Pediatric_Heart_Sound_AI/README.md) | Computational model development and evaluation |
-| [Structure-based molecular research and docking](15_Structure_Based_Molecular_Research/README.md) | Computational investigation; experimental validation pending |
-| [Radiopharmaceutical chemistry informatics](16_Radiopharmaceutical_Chemistry_AI/README.md) | Exploratory data and modeling research |
-| [Mass spectrometry and molecular identification](17_Mass_Spectrometry_Identification/README.md) | Competition-oriented research and local validation |
-
-### Computer vision & applied ML
-
-| Project | Status |
-| --- | --- |
-| [Monocular vision and distance estimation](18_Monocular_Vision/README.md) | Research and engineering development |
-| [Predictive modeling, ranking and recommender systems](19_Predictive_And_Recommender_Systems/README.md) | Earlier applied algorithm work |
-| [Food image recognition](20_Food_Recognition/README.md) | Computer vision research |
-
-## Research and engineering trajectory
-
-Earlier work focused on prediction, advertising and recommendation algorithms. Subsequent work expanded into medical-image analysis and anatomically structured AI. From 2024 onward the research emphasis broadened to natural-resource knowledge systems, remote sensing and geospatial intelligence, alongside computational scientific AI. The 2025–2026 case studies document this continuing transition toward evidence-aware multimodal systems. These periods are broad career stages, not exact project start or end dates.
-
-## Reproducible public demonstrations
-
-The examples use synthetic data and newly prepared, standalone code. They do not reproduce private projects or competition submissions.
-
-- [Binary segmentation evaluation](examples/README.md): IoU, precision, recall and explicit exclusion masks.
-- [Evidence-aware register example](examples/evidence_register.py): validation of source IDs, planned versus confirmed statuses and reviewable count/area outputs on invented municipal records.
+From the repository root:
 
 ```bash
 python3 examples/mask_evaluation.py
 python3 examples/evidence_register.py
+python3 examples/temporal_change/temporal_change_audit.py
 python3 -m unittest discover -s tests -v
+python3 -m unittest discover -s examples/temporal_change -p 'test_*.py' -v
 ```
 
-## Evidence and release policy
+The temporal audit example has six synthetic cells, four of which can be compared. It reports 4 m² gained, 4 m² lost and zero net change. All five tests for this example passed locally.
 
-Public case studies are high-level descriptions of work, not claims of sole authorship or releases of employer-owned intellectual property. Internal metrics, code, data, medical records and unpublished patent mechanisms are withheld. No contest questions, answers, source data or solver code are published while the competition is active. Proposed, exploratory and internally evaluated work are explicitly distinguished from independently validated or publicly scored results. The portfolio owner should review project descriptions and attribution before public release.
+## Medical imaging and molecular research
 
-GitHub: [newledge](https://github.com/newledge)
+- [Hand radiograph analysis and bone-age estimation](13_Bone_Maturity_AI/README.md) — anatomical region detection and global/local image analysis.
+- [Pediatric heart-sound analysis](14_Pediatric_Heart_Sound_AI/README.md) — acoustic features and abnormal heart-sound risk classification.
+- [Molecular screening](05_Scientific_AI/README.md) — computational screening and assessment of molecular candidates.
+- [Protein–ligand structure analysis and docking](15_Structure_Based_Molecular_Research/README.md) — binding-site analysis and structure-based screening.
+- [Radiopharmaceutical chemistry informatics](16_Radiopharmaceutical_Chemistry_AI/README.md) — exploratory work on radiometal coordination chemistry and molecular property modeling.
+- [Mass spectrometry and molecular identification](17_Mass_Spectrometry_Identification/README.md) — spectral analysis and local model evaluation.
+
+These are computational studies; clinical performance and drug efficacy require separate validation.
+
+## Computer vision, robotics and earlier work
+
+- [Monocular vision and depth estimation](18_Monocular_Vision/README.md) — depth prediction and distance estimation from camera images.
+- Robotic interception (OIPP) — motion prediction and closed-loop control in simulation. Physical robot testing is not established.
+- [Food image recognition](20_Food_Recognition/README.md) — fine-grained visual classification.
+- [Prediction, ranking and recommendation](19_Predictive_And_Recommender_Systems/README.md) — earlier work on CTR prediction, FTRL, XGBoost, ALS and Spark/Hive data pipelines.
+
+## Further notes
+
+[Research topics](docs/research-capabilities.md) · [Evaluation methods](docs/evaluation-and-release.md)
+
+Some projects were developed with colleagues as part of my professional work. The project pages describe my technical experience, not a release of institutional software or data. Internal metrics, unpublished inventions and restricted materials are excluded; the Python examples are standalone demonstrations.
