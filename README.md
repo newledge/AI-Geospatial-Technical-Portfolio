@@ -1,6 +1,6 @@
 # Yongzhe Zhang — AI Research and Engineering
 
-[GitHub](https://github.com/newledge) · [Email](mailto:zhangyongzhea@126.com)
+[Research homepage](https://newledge.github.io/) · [Research videos](https://newledge.github.io/#videos) · [GitHub](https://github.com/newledge) · [Email](mailto:albertzhangyongzhe@gmail.com)
 
 I've worked in algorithm development since 2014. I started with advertising, ranking and recommendation systems, then moved into computer vision and medical imaging. Since 2024, much of my work has been in remote sensing, GIS and language models for natural-resource applications. I also work on molecular modeling and robotic motion prediction.
 
@@ -65,7 +65,10 @@ These are computational studies; clinical performance and drug efficacy require 
 ## Computer vision, robotics and earlier work
 
 - [Monocular vision and depth estimation](18_Monocular_Vision/README.md) — depth prediction and distance estimation from camera images.
-- Robotic interception (OIPP) — motion prediction and closed-loop control in simulation. Physical robot testing is not established.
+- [Stereo vision and distance estimation](docs/stereo-ranging.md) — disparity, distance error and valid coverage across distance ranges.
+- [Thermal imagery and depth boundaries](docs/thermal-depth.md) — testing when thermal contrast corresponds to a change in depth at night.
+- [Robotic interception (OIPP)](docs/robotic-interception.md) — motion prediction and closed-loop control in simulation.
+- [Road hazard prediction (PPR)](docs/road-hazard-replay.md) — an offline replay of vehicle positions, risk estimates and simulated evasive action.
 - [Food image recognition](20_Food_Recognition/README.md) — fine-grained visual classification.
 - [Prediction, ranking and recommendation](19_Predictive_And_Recommender_Systems/README.md) — earlier work on CTR prediction, FTRL, XGBoost, ALS and Spark/Hive data pipelines.
 
